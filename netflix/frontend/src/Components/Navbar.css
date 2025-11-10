@@ -1,0 +1,16 @@
+.nav-links {
+  color: black;          /* Tailwind gray-300 */
+  font-weight: 500;        /* Tailwind font-medium */
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links:hover {
+  color: #1f1f1f;          /* hover:text-white */
+  transform: scale(1.09);  /* hover:scale-105 */
+}
+
+/* Optional: highlight the active link */
+.active-link {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}

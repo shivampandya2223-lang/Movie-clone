@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.nav-links {
+  display: flex;
+  gap: 2.25rem; /* same as Tailwind gap-9 */
+  color: #d1d5db; /* Tailwind gray-300 */
+  font-weight: 500; /* Tailwind font-medium */
+}
+
+.nav-links a {
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #ffffff; /* white */
+  transform: scale(1.05);
+}
